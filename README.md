@@ -74,6 +74,18 @@ Dự án này là một trang web thương mại điện tử được xây dự
     ```
     Ứng dụng sẽ chạy tại `http://127.0.0.1:5000`. Lần đầu tiên chạy, cơ sở dữ liệu và 20 sản phẩm mẫu sẽ được tự động tạo.
 
+### Chạy với Docker (Tùy chọn)
+
+Nếu bạn đã cài đặt Docker, bạn có thể dễ dàng chạy dự án bằng `docker-compose`.
+
+1.  **Build và chạy các container:**
+    ```sh
+    cd docker
+
+    docker-compose up --build
+    ```
+    Ứng dụng sẽ có thể truy cập tại `http://localhost:5000`.
+
 ## 📂 Cấu trúc dự án
 
 ```
